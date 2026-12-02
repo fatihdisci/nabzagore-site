@@ -1,0 +1,405 @@
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#fff5e5" />
+    <meta
+      name="description"
+      content="Nabza Göre, ruh hâlinden, ihtiyacından ve müzik zevkinden yola çıkarak sana o an için bir seçki hazırlayan mobil müzik keşfi uygulaması."
+    />
+    <title>Nabza Göre — Şu anın bir sesi var.</title>
+    <link rel="alternate" hreflang="tr" href="./index.html?lang=tr" />
+    <link rel="alternate" hreflang="en" href="./en.html" />
+    <script src="./language.js"></script>
+    <link
+      rel="preload"
+      href="./assets/space-grotesk.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link rel="stylesheet" href="./style.css" />
+    <script src="./site.js" defer></script>
+  </head>
+  <body>
+    <a class="skip" href="#icerik">İçeriğe geç</a>
+    <header class="header shell" id="bas">
+      <a class="wordmark" href="#bas" aria-label="nabzagöre!, sayfa başı"
+        >nabzagöre<span>!</span></a
+      >
+      <nav aria-label="Ana menü">
+        <a href="#uygulama">Uygulama</a><a href="#ritimler">Ayın Ritmi</a
+        ><a href="#sorular">Sorular</a>
+      </nav>
+      <details class="mobile-nav">
+        <summary aria-label="Sayfa menüsü">
+          <span class="hamburger" aria-hidden="true"></span>
+        </summary>
+        <nav aria-label="Mobil menü">
+          <a href="#uygulama">Uygulama</a><a href="#ritimler">Ayın Ritmi</a
+          ><a href="#sorular">Sorular</a>
+          <a class="mobile-release" href="#cikis">Çıkış bilgisi</a>
+        </nav>
+      </details>
+      <div class="language-switch" role="group" aria-label="Site dili">
+        <a
+          href="./index.html?lang=tr"
+          data-language="tr"
+          lang="tr"
+          hreflang="tr"
+          aria-label="TR · Türkçe"
+          aria-current="true"
+          >TR</a
+        >
+        <a
+          href="./en.html?lang=en"
+          data-language="en"
+          lang="en"
+          hreflang="en"
+          aria-label="EN · English"
+          >EN</a
+        >
+      </div>
+      <a class="header-release" href="#cikis"
+        >Çıkış bilgisi <span aria-hidden="true">↘</span></a
+      >
+    </header>
+    <main id="icerik">
+      <section class="hero shell" aria-labelledby="hero-title">
+        <div class="hero-intro">
+          <p class="eyebrow">
+            <span class="levels" aria-hidden="true"
+              ><i></i><i></i><i></i><i></i><i></i
+            ></span>
+            Mobil müzik keşfi
+          </p>
+          <h1 id="hero-title">Şu anın<br /><em>bir sesi var.</em></h1>
+          <p class="lede">
+            Kafanı toplarken, yolda yürürken, biraz soluklanırken. Nabza Göre,
+            ruh hâline ve o an yaptığın şeye eşlik edecek şarkıları seçer.
+          </p>
+          <a class="button primary" href="#uygulama"
+            >Uygulamaya göz at <span aria-hidden="true">↓</span></a
+          >
+        </div>
+        <figure class="hero-stage">
+          <div class="record-scene">
+            <div class="vinyl" aria-hidden="true"><i></i></div>
+            <div class="sleeve">
+              <div class="cover-face cover-front">
+                <img
+                  src="./assets/anin-sesi.webp"
+                  srcset="
+                    ./assets/anin-sesi-384.webp  384w,
+                    ./assets/anin-sesi-672.webp  672w,
+                    ./assets/anin-sesi.webp     1050w
+                  "
+                  sizes="(max-width: 700px) min(65vw, 320px), (min-width: 1692px) 540px, 34vw"
+                  alt="Mercan renkli bir plak kapağında gözleri kapalı, kulaklıkla müzik dinleyen bir figür."
+                  width="1050"
+                  height="1050"
+                  fetchpriority="high"
+                />
+                <span class="cover-signature" aria-hidden="true"
+                  >nabzagöre!</span
+                >
+              </div>
+              <div class="cover-face cover-back" hidden>
+                <div class="liner-top">
+                  <span class="side">B yüzü</span
+                  ><span class="liner-stamp" aria-hidden="true"></span>
+                </div>
+                <p class="liner-heading">Seçkinin içinde.</p>
+                <ol class="liner-list">
+                  <li>Ruh hâlin</li>
+                  <li>İhtiyacın</li>
+                  <li>Yaptığın şey</li>
+                </ol>
+                <span class="back-signature">nabzagöre!</span>
+              </div>
+            </div>
+          </div>
+          <figcaption>
+            <span>“Anın Sesi” <b>／</b> Kapak çalışması</span
+            ><button class="flip" type="button" aria-pressed="false" hidden>
+              <span aria-hidden="true">↻</span> Kapağı çevir
+            </button>
+          </figcaption>
+        </figure>
+      </section>
+      <section class="catalog" aria-label="Uygulamanın müzik kataloğu">
+        <div class="catalog-inner shell">
+          <p class="catalog-name">
+            <span class="groove-mark" aria-hidden="true"></span
+            ><span>Müzik <br />kataloğu</span>
+          </p>
+          <dl>
+            <div>
+              <dt>Şarkı</dt>
+              <dd>22.085</dd>
+            </div>
+            <div>
+              <dt>Tür seçeneği</dt>
+              <dd>21</dd>
+            </div>
+            <div>
+              <dt>Dil seçeneği</dt>
+              <dd>10</dd>
+            </div>
+          </dl>
+        </div>
+      </section>
+      <section
+        class="experience shell"
+        id="uygulama"
+        aria-labelledby="experience-title"
+      >
+        <div class="section-heading">
+          <p class="eyebrow"><span class="line"></span> Uygulamanın içinden</p>
+          <h2 id="experience-title">Kendi ritmini <em>bul.</em></h2>
+        </div>
+        <div class="showcase">
+          <div
+            class="chapter-tabs"
+            role="tablist"
+            aria-label="Uygulama ekranları"
+            hidden
+          ></div>
+          <div class="chapters">
+            <article
+              class="chapter"
+              id="chapter-kesif"
+              data-label="Keşif"
+              data-art="kesif"
+              data-alt="Keşif ekranında ruh hâli için resimli seçenekleri gösteren uygulama görüntüsü."
+              data-caption="Keşif · Ruh hâli"
+            >
+              <h3>O anı seç.</h3>
+              <p>
+                Seçimini yaptığında sıradaki bölüm aşağı doğru açılır. Geri
+                dönüp ruh hâlini, ihtiyacını veya aktiviteni değiştirebilirsin.
+                Seçkinde en fazla on şarkı yer alır.
+              </p>
+              <img
+                class="inline-screen"
+                src="./assets/kesif.webp"
+                width="603"
+                height="1311"
+                alt="Keşif ekranının örnek görüntüsü."
+                loading="lazy"
+              />
+            </article>
+            <article
+              class="chapter"
+              id="chapter-ritimler"
+              data-label="Ritimlerim"
+              data-art="ritimler"
+              data-alt="Ritimlerim ekranında haftanın kapağı ve seçkisi."
+              data-caption="Ritimlerim · Bu hafta"
+            >
+              <h3>Ritmini takip et.</h3>
+              <p>
+                Bugünün seçkisinde yeni şarkılarla tanış. Hafta boyunca
+                beğendiklerin ve favorilerin biriktikçe haftalık seçkin de
+                şekillenir.
+              </p>
+              <img
+                class="inline-screen"
+                src="./assets/ritimler.webp"
+                width="603"
+                height="1311"
+                alt="Haftalık ritim ekranının örnek görüntüsü."
+                loading="lazy"
+              />
+            </article>
+            <article
+              class="chapter"
+              id="chapter-favoriler"
+              data-label="Favoriler"
+              data-art="favoriler"
+              data-alt="Favoriler ekranında kaydedilen şarkılar ve listeler için ayrı bölümler."
+              data-caption="Favoriler · Kaydettiklerin"
+            >
+              <h3>Geri dön, yine dinle.</h3>
+              <p>
+                Sevdiğin bir şarkıyı favorilerine ekle. O gün keşfettiğin
+                seçkiyi kaydedip başka bir gün aynı sırayla yeniden aç.
+              </p>
+              <img
+                class="inline-screen"
+                src="./assets/favoriler.webp"
+                width="603"
+                height="1311"
+                alt="Favoriler ekranının örnek görüntüsü."
+                loading="lazy"
+              />
+            </article>
+            <p class="platforms">
+              Şarkılarını Spotify, Apple Music veya YouTube’da açabilirsin.
+            </p>
+          </div>
+          <figure class="screen-print" hidden>
+            <div class="rings" aria-hidden="true"></div>
+            <div class="phone">
+              <img
+                id="screen"
+                src="./assets/kesif.webp"
+                width="603"
+                height="1311"
+                alt="Keşif ekranında ruh hâli için resimli seçenekleri gösteren uygulama görüntüsü."
+                loading="lazy"
+              />
+            </div>
+            <div class="detail-print" aria-hidden="true">
+              <img
+                src="./assets/kesif.webp"
+                alt=""
+                width="603"
+                height="1311"
+                loading="lazy"
+              />
+            </div>
+            <button class="enlarge" type="button" aria-haspopup="dialog" hidden>
+              <span class="enlarge-label"
+                >Ekranı büyüt <span aria-hidden="true">↗</span></span
+              >
+            </button>
+            <figcaption id="screen-caption">Keşif · Ruh hâli</figcaption>
+          </figure>
+        </div>
+      </section>
+      <dialog class="screen-dialog" aria-labelledby="inspect-title">
+        <div class="inspect-bar">
+          <span id="inspect-title"></span
+          ><button class="inspect-close" type="button" autofocus>
+            Kapat <span aria-hidden="true">×</span>
+          </button>
+        </div>
+        <div class="inspect-paper"></div>
+      </dialog>
+      <section class="monthly" id="ritimler" aria-labelledby="monthly-title">
+        <div class="monthly-inner shell">
+          <figure class="monthly-art">
+            <fieldset class="cover-formats">
+              <legend class="sr-only">Örnek kapağın biçimi</legend>
+              <label
+                ><input
+                  type="radio"
+                  name="cover-format"
+                  value="post"
+                  checked
+                /><span>Gönderi <b>4:5</b></span></label
+              >
+              <label
+                ><input type="radio" name="cover-format" value="story" /><span
+                  >Hikâye <b>9:16</b></span
+                ></label
+              >
+            </fieldset>
+            <div class="proofs">
+              <img
+                class="proof-post"
+                src="./assets/ay-kapagi.webp"
+                width="630"
+                height="788"
+                alt="Örnek 4:5 gönderi kapağı. Türler arası gezgin, Kasım 2026."
+                loading="lazy"
+              /><img
+                class="proof-story"
+                src="./assets/ay-hikaye.webp"
+                width="540"
+                height="960"
+                alt="Örnek 9:16 hikâye kapağı. Türler arası gezgin unvanının altında ayın türleri ve keşif sayıları bulunur."
+                loading="lazy"
+              />
+            </div>
+            <figcaption>Ayın Ritmi ／ Örnek paylaşım kapakları</figcaption>
+          </figure>
+          <div class="monthly-copy">
+            <p class="eyebrow"><span class="line"></span> Ayın Ritmi</p>
+            <h2 id="monthly-title">Bir ay,<br /><em>bir kapak.</em></h2>
+            <p>
+              Bu ay hangi türlere döndün? Hangi şarkıları kendine sakladın? Ayın
+              Ritmi, uygulamadaki keşiflerini bir albüm kapağında bir araya
+              getirir.
+            </p>
+            <p>Aynı ayın hikâye ve gönderi kapaklarını karşılaştır.</p>
+          </div>
+        </div>
+      </section>
+      <section
+        class="questions shell"
+        id="sorular"
+        aria-labelledby="questions-title"
+      >
+        <div>
+          <p class="eyebrow"><span class="line"></span> Ürün hakkında</p>
+          <h2 id="questions-title">Merak<br /><em>edilenler.</em></h2>
+        </div>
+        <div class="answers">
+          <details id="cikis">
+            <summary>
+              Uygulama ne zaman çıkacak?<span
+                class="chapter-icon"
+                aria-hidden="true"
+              ></span>
+            </summary>
+            <p>
+              İlk sürüm iPhone için hazırlanıyor. Yayımlandığında App Store
+              bağlantısını burada bulabileceksin.
+            </p>
+          </details>
+          <details>
+            <summary>
+              Keşfetmek için hesap gerekiyor mu?<span
+                class="chapter-icon"
+                aria-hidden="true"
+              ></span>
+            </summary>
+            <p>
+              Hayır. Uygulamada hesap ve giriş yok. Tercihlerin ve kaydettiğin
+              keşifler telefonunda kalır.
+            </p>
+          </details>
+          <details>
+            <summary>
+              Nabzımı girmem gerekiyor mu?<span
+                class="chapter-icon"
+                aria-hidden="true"
+              ></span>
+            </summary>
+            <p>
+              Nabız girişi isteğe bağlı. İstersen o anki değeri kendin
+              ekleyebilirsin. Girdiğin değer cihazında kalır. Ruh hâlin ve müzik
+              tercihlerinle de keşfe başlayabilirsin.
+            </p>
+          </details>
+          <details>
+            <summary>
+              Şarkıları nerede dinlerim?<span
+                class="chapter-icon"
+                aria-hidden="true"
+              ></span>
+            </summary>
+            <p>
+              Nabza Göre’den seçtiğin müzik servisine geçersin. Doğrulanmış bir
+              bağlantı varsa şarkı sayfası açılır. Diğer şarkılar için sanatçı
+              ve şarkı adıyla arama açılır.
+            </p>
+          </details>
+        </div>
+      </section>
+    </main>
+    <footer class="footer">
+      <div class="shell">
+        <a class="wordmark" href="#bas" aria-label="nabzagöre!, sayfa başı"
+          >nabzagöre<span>!</span></a
+        ><a class="legal-link" href="https://getsongbpm.com" rel="noopener">Tempo verisi: GetSongBPM</a
+        ><a class="back-top" href="#bas"
+          >Başa dön <span aria-hidden="true">↑</span></a
+        >
+      </div>
+    </footer>
+  </body>
+</html>
